@@ -11,7 +11,7 @@ st.header('Stock Market Prediction')
 
 stock = st.text_input('Enter Stock Symbol','GOOG')
 start = '2015-01-01'
-end   = '2025-8-30'
+end   = '2025-10-1'
 
 data = yf.download(stock,start,end)
 
